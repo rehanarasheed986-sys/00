@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Zayon Space</string>
+    <string name="nav_space">Space</string>
+    <string name="nav_hud">HUD</string>
+    <string name="nav_macros">Macros</string>
+    <string name="nav_lab">Game Lab</string>
+    <string name="nav_settings">Console</string>
+    <string name="macro_service_description">Executes user-configured touch macro sequences (taps and swipes) triggered from Zayon Space.</string>
+</resources>

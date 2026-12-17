@@ -1,0 +1,6 @@
+{
+  "name": "Zayon Space",
+  "description": "Game launcher, live hardware telemetry HUD, per-game tuning profiles, and touchscreen diagnostic lab for Android gaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
